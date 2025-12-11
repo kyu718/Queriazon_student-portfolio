@@ -1,0 +1,37 @@
+
+{% block style %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='login.css') }}">
+{% endblock %}
+{% block content %}
+
+<img src = "{{ url_for('static', filename='kyu.jpg') }}" id="myimage">
+<section class = "main">
+    <div class="navbar">
+            <a href="{{ url_for('home') }}">Home</a>
+                {% if current_user.is_authenticated %}
+                {% if current_user.is_admin %}
+            <a href="{{ url_for('admin_dashboard') }}">Admin</a>
+                {% endif %}
+            <a href="{{ url_for('dashboard') }}">Dashboard</a>
+            <a href="{{ url_for('profile') }}">Profile</a>
+            <a href="{{ url_for('projects') }}">Projects</a>
+            <a href="{{ url_for('logout') }}">Logout</a>
+                {% else %}
+            <a href="{{ url_for('login') }}">Login</a>
+            <a href="{{ url_for('register') }}">Register</a>
+                {% endif %}
+        </div>
+    <div class = "main-text">
+        <div class="innerbox">
+
+        <h2>Login</h2>
+        <form method="POST">
+        <label>Email:</label><input type="email" name="email" required>
+        <label>Password:</label><input type="password" name="password" required>
+        <button type="submit">Login</button>
+        </form>
+
+        </div>
+    </div>
+</section>
+{% endblock %}

@@ -1,0 +1,37 @@
+.card {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background: #fff;
+    border-radius: 40px;
+    width: 50em;
+    padding: 50px;
+    text-align: center;
+}
+
+.know form{
+    display:flex;
+    flex-direction: column;
+    gap:20px;
+}
+
+.table-wrap {
+    width: 100%;   
+    display: flex;
+}
+
+.table-wrap table {
+    width: 100%;  
+}
+
+#del{
+    text-decoration:none;
+    color: #ff0000;
+    transition:0.4s;
+}
+
+#editz{
+    text-decoration:none;
+    color: #bd009d;
+    transition:0.4s;
+}

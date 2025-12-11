@@ -1,0 +1,150 @@
+body {
+ font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+ margin: 20px;
+ background-image:"{{ url_for('static', filename='kyu.jpg') }}";
+ object-fit: cover;
+}
+
+#myimage {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    min-width: 100%;
+    min-height: 100%;
+    z-index: -1;
+}
+
+.navbar {
+ background-color:#C1856D;
+ text-align: center;
+ padding: 30px;
+ border-radius: 20px;
+ color: white;
+ margin-bottom: 15px;
+}
+
+.navbar a {
+ color: white;
+ text-decoration: none;
+ margin-right: 12px;
+ font-weight: 600;
+}
+
+.main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 10%;
+  background-color: #7d8423;
+  min-height: 90vh;
+  border-bottom-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+  color: #fff;
+}
+
+.main-text {
+  flex: 1;
+  max-width: 500px;
+}
+
+.main-text h1 {
+  font-size: 4rem;
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.main-text p {
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+  color: #f1f1f1;
+}
+
+.main-image {
+  flex: 1;
+  text-align: right;
+}
+
+
+.hero-image img {
+  width: 90%;
+  max-width: 450px;
+  border-radius: 50% 50% 0 0;
+}
+
+/* Responsive for smaller screens */
+@media (max-width: 900px) {
+  .main {
+    flex-direction: column;
+    text-align: center;
+    padding: 60px 5%;
+  }
+
+  .main-image {
+    margin-top: 40px;
+    text-align: center;
+  }
+
+  .main-image img {
+    width: 80%;
+    border-radius: 50%;
+  }
+}
+
+.content {
+ padding: 16px;
+ border-radius: 8px;
+ box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+ display: flex;
+ justify-content: center;
+ align-items: center;
+}
+
+h2 {
+ color: #8a0083;
+}
+
+button, .btn {
+ background-color: #8a0083;
+ color: white;
+ padding: 8px 14px;
+ border: none;
+ border-radius: 6px;
+ cursor: pointer;
+}
+
+table {
+ width: 100%;
+ border-collapse: collapse;
+}
+
+th, td {
+ padding: 8px;
+ border: 1px solid #ddd;
+}
+
+.alert-success { color: green; }
+.alert-danger { color: red; }
+.alert-info { color: #0A8C82; }
+.project-grid {
+ display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+ gap: 16px;
+}
+
+.project-card {
+ border: 1px solid #ddd;
+ padding: 10px;
+ border-radius: 8px;
+ background: #fff;
+}
+
+img {
+ max-width: 100%;
+ border-radius: 6px;
+}
+
+.layoutrow{
+  display:flex;
+  justify-content: center;
+}

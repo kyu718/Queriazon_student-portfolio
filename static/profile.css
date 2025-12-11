@@ -1,0 +1,30 @@
+.card{
+    display:flex;
+    align-items:center;
+    background:#fff;
+    width:50em;
+    border-radius: 40px;
+    justify-content: center;
+    padding:50px;
+    text-align: center;
+  
+}
+
+#anchor{
+    text-decoration:none;
+    color: #8a0083;
+    transition:0.4s;
+}
+
+#pbutton{
+    padding:5px;
+    background:rgb(230, 229, 254);
+    width:200px;
+    text-align:center;
+    transition:0.4s;
+    border-radius: 5px;
+}
+
+#pbutton:hover{
+    transform: translateY(-5px);
+}

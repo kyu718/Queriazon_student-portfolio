@@ -1,0 +1,27 @@
+{% extends "layout.html" %}
+{% block title %}Dashboard{% endblock %}
+
+{% block style %}
+<link rel="stylesheet" href="{{ url_for('static', filename='dashboard.css') }}">
+{% endblock %}
+    
+{% block content %}
+
+<div class="card">
+    <div class="">
+        <h2 id="greet">Hello, {{ current_user.username }}!</h2>
+        <p id="pport"><a href="{{ url_for('public_portfolio', username=current_user.username)}}" target="_blank" id="Pubport">View My Public Portfolio</a></p>
+
+        <h3>Your Projects</h3>
+        <ul>
+        {% for p in projects %}
+        <li>{{ p.title }} - <a id="editanchor" href="{{ url_for('edit_project', id=p.id)}}">Edit</a></li>
+        {% else %}
+        <li>No projects yet.</li>
+        {% endfor %}
+        </ul>
+    </div>
+</div>
+
+
+{% endblock %}
